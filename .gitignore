@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+venv/
+.pytest_cache/
+.coverage
+backend/uploads/
+backend/generated/
+uploads/
+generated/
+personal_data/
+private_data/
+document_data/
+*.pdf
+*.tmp
+
+# Node
+node_modules/
+dist/
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.log
