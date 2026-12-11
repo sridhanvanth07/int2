@@ -1,0 +1,176 @@
+{
+  "single_region": {
+    "document_id": "synthetic-single",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "r1",
+        "text": "Rotor index: R-4",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 210, "y_max": 55},
+        "confidence": 0.98,
+        "page_number": 1
+      }
+    ]
+  },
+  "multi_region": {
+    "document_id": "synthetic-multi-region",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "label",
+        "text": "Dispatch window:",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 180, "y_max": 55},
+        "confidence": 0.97,
+        "page_number": 1
+      },
+      {
+        "region_id": "value",
+        "text": "09:00",
+        "bounding_box": {"x_min": 185, "y_min": 20, "x_max": 260, "y_max": 55},
+        "confidence": 0.95,
+        "page_number": 1
+      }
+    ]
+  },
+  "candidates": {
+    "document_id": "synthetic-candidates",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "options",
+        "text": "Allowed speed: 14 km/h or 22 km/h",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 360, "y_max": 55},
+        "confidence": 0.99,
+        "page_number": 1
+      }
+    ]
+  },
+  "conflicting_values": {
+    "document_id": "synthetic-conflict",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "open",
+        "text": "Mode: open",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 170, "y_max": 55},
+        "confidence": 0.94,
+        "page_number": 1
+      },
+      {
+        "region_id": "closed",
+        "text": "Mode: closed",
+        "bounding_box": {"x_min": 10, "y_min": 70, "x_max": 180, "y_max": 105},
+        "confidence": 0.93,
+        "page_number": 1
+      }
+    ]
+  },
+  "ambiguous_association": {
+    "document_id": "synthetic-association",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "amb-label",
+        "text": "State",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 80, "y_max": 55},
+        "confidence": 0.95,
+        "page_number": 1
+      },
+      {
+        "region_id": "amb-values",
+        "text": "east / west",
+        "bounding_box": {"x_min": 10, "y_min": 60, "x_max": 150, "y_max": 95},
+        "confidence": 0.91,
+        "page_number": 1
+      }
+    ]
+  },
+  "repeated_fields": {
+    "document_id": "synthetic-repeated",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "tag1",
+        "text": "Tag: amber",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 130, "y_max": 55},
+        "confidence": 0.98,
+        "page_number": 1
+      },
+      {
+        "region_id": "tag2",
+        "text": "Tag: cobalt",
+        "bounding_box": {"x_min": 10, "y_min": 60, "x_max": 140, "y_max": 95},
+        "confidence": 0.98,
+        "page_number": 1
+      }
+    ]
+  },
+  "multi_page": {
+    "document_id": "synthetic-multipage",
+    "pages": [
+      {"page_number": 1, "width": 800, "height": 1000},
+      {"page_number": 2, "width": 800, "height": 1000}
+    ],
+    "regions": [
+      {
+        "region_id": "p1",
+        "text": "Batch: B-17",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 180, "y_max": 55},
+        "confidence": 0.98,
+        "page_number": 1
+      },
+      {
+        "region_id": "p2",
+        "text": "Result: stable",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 190, "y_max": 55},
+        "confidence": 0.96,
+        "page_number": 2
+      }
+    ]
+  },
+  "empty": {"document_id": "synthetic-empty", "pages": [], "regions": []},
+  "duplicate_region_ids": {
+    "document_id": "synthetic-duplicate",
+    "regions": [
+      {
+        "region_id": "dup",
+        "text": "One",
+        "bounding_box": {"x_min": 0, "y_min": 0, "x_max": 10, "y_max": 10},
+        "confidence": 0.9,
+        "page_number": 1
+      },
+      {
+        "region_id": "dup",
+        "text": "Two",
+        "bounding_box": {"x_min": 0, "y_min": 20, "x_max": 10, "y_max": 30},
+        "confidence": 0.9,
+        "page_number": 1
+      }
+    ]
+  },
+  "invalid_coordinates": {
+    "document_id": "synthetic-invalid-box",
+    "regions": [
+      {
+        "region_id": "bad-box",
+        "text": "Bad box",
+        "bounding_box": {"x_min": 5, "y_min": 5, "x_max": 5, "y_max": 10},
+        "confidence": 0.9,
+        "page_number": 1
+      }
+    ]
+  },
+  "ocr_mistake": {
+    "document_id": "synthetic-ocr-mistake",
+    "pages": [{"page_number": 1, "width": 800, "height": 1000}],
+    "regions": [
+      {
+        "region_id": "ocr1",
+        "text": "TotaI: $1O8.5O",
+        "bounding_box": {"x_min": 10, "y_min": 20, "x_max": 220, "y_max": 55},
+        "confidence": 0.62,
+        "page_number": 1
+      }
+    ]
+  }
+}

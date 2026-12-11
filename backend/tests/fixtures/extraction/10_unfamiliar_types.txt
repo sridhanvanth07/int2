@@ -1,0 +1,2 @@
+Spectral drift: 4.2 Hz
+Glyph index: K-19

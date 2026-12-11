@@ -1,0 +1,3 @@
+Event: Repair café
+Date: 12 August 2026
+Location: North Hall

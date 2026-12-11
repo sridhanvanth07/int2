@@ -1,1 +1,1 @@
-"""PDF generation package placeholder; no generation implementation in Phase 0."""
+"""Transient PDF generation from confirmed generic review data."""
